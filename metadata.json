@@ -1,0 +1,6 @@
+{
+  "name": "Nexfuza",
+  "description": "Premium Custom Software Development & AI Integration. Nexfuza builds intelligent, high-performance web applications, mobile apps, and enterprise systems tailored to grow your business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
